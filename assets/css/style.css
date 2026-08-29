@@ -1,0 +1,69 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 10px;
+    border: 2px solid blue;
+
+}
+
+.main {
+     border: 2px solid blue;
+     margin: 10px;
+}
+
+nav {
+    border: 2px solid blue;
+    margin: 10px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+}
+.nav-logo {
+    border: 2px solid blue;
+    margin: 10px;
+    width: 100px;
+}
+.nav-links {
+    border: 2px solid blue;
+    margin: 10px;
+
+}
+
+
+.hero {
+   border: 2px solid blue;
+   margin: 10px;
+}
+
+.services {
+    border: 2px solid yellow;
+    margin: 10px;
+}
+.team {
+    border: 2px solid yellow;
+    margin: 10px;
+}
+
+.team-member {
+    border: 2px solid green;
+    margin: 10px;
+}
+.testimonials {
+    border: 2px solid green;
+    margin: 10px;
+}
+footer {
+    border: 2px solid yellow;
+    margin: 10px;
+}
+
+.footer-content {
+    border: 2px solid green;
+    margin: 10px;
+}
+.social-media {
+    border: 2px solid green;
+    margin: 10px;
+}
+
+

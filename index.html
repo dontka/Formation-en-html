@@ -3,36 +3,95 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Exercises <HTMl></HTMl></title>
+    <title>Formation HTML</title>
+    <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
     <main>
         <header>
             <nav>
-
+                <img src="assets/images/logo.png" alt="Logo du site" class="nav-logo">
+                <ul class="nav-links">
+                    <li><a href="#">Accueil</a></li>
+                    <li><a href="#">À propos</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
             </nav>
 
-            <div>
-
+            <div class="hero">
+                <h1>Bienvenue sur notre site</h1>
+                <p>Découvrez nos services et notre expertise.</p>
+                <button type="button">En savoir plus</button>
             </div>
         </header>
+        <div class="main">
+            <div class="services">
+                <h2>Nos Services</h2>
+                <p>Découvrez nos différents services et solutions.</p>
+                <ol>
+                    <li>Formation HTML</li>
+                    <li>Formation CSS</li>
+                    <li>Formation JavaScript</li>
+                </ol>
+                <aside>
+                    <img src="assets/images/service1.jpg" alt="Service 1">
+                </aside>
+            </div>
+            <div class="team">
+                <h2>Notre Équipe</h2>
+                <p>Rencontrez notre équipe de professionnels.</p>
+                <!-- Ci dessous les autres membres de l'équipe -->
+                <div class="team-member">
+                    <img src="assets/images/team1.jpg" alt="Membre de l'équipe 1">
+                    <h3>Donatien K.</h3>
+                    <p>Expert en développement web</p>
+                </div>
+                <!-- Ci dessous les autres membres de l'équipe -->
+                <div class="team-member">
+                    <img src="assets/images/team2.jpg" alt="Membre de l'équipe 2">
+                    <h3>Arthur A.</h3>
+                    <p>Spécialiste en design UX/UI</p>
+                </div>
 
-        <article>
-            <section>
-
-            </section>
-            <section>
-
-            </section>
-
-            <aside>
-
-            </aside>
-        </article>
-
-        <footer>
-
-        </footer>
+                <div class="team-member">
+                    <img src="assets/images/team3.jpg" alt="Membre de l'équipe 3">
+                    <h3>Henry H.</h3>
+                    <p>Chef de projet</p>
+                </div>   
+            </div>
+            <div class="testimonials">
+                <h2>Témoignages</h2>
+                <p>Découvrez ce que nos clients disent de nos services.</p>
+                <div class="testimonial">
+                    <img src="assets/images/user1.jpg" alt="Client Satisfait">
+                    <h3>Jean Dupont</h3>
+                    <p>"Excellent service et équipe très professionnelle!"</p>
+                </div>
+            </div>
+        </div>
     </main>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="assets/images/logo.png" alt="Logo du site">
+                <p>&copy; 2025 Formation HTML. Tous droits réservés.</p>
+            </div>
+            <ul>
+                <li><a href="#">Politique de confidentialité</a></li>
+                <li><a href="#">Conditions d'utilisation</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+            
+        <div class="social-media">
+            <p>Suivez-nous sur les réseaux sociaux :</p>
+            <ul>
+                <li><a href="#"><img src="assets/images/facebook.png" alt="Facebook"></a></li>
+                <li><a href="#"><img src="assets/images/twitter.png" alt="Twitter"></a></li>
+                <li><a href="#"><img src="assets/images/instagram.png" alt="Instagram"></a></li>
+            </ul>
+        </div>
+    </footer>
 </body>
 </html>
